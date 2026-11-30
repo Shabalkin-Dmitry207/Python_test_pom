@@ -14,7 +14,7 @@ class TestLogin:
         page.goto(settings.BASE_URL, wait_until="domcontentloaded")
         assert "saucedemo" in page.url
 
-    @allure.story("Негативный сценарий с разнцми форматми данных")
+    @allure.story("Негативный сценарий с разными форматами данных")
     @allure.title("Вход с неверными форматами данных: {key}")
     @pytest.mark.parametrize("key, value", settings.INVALID_LOGIN_PASSWORD.items())
     def test_login_click_with_incorrect_format(self, page, key, value):
